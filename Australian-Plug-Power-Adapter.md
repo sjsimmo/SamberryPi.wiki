@@ -6,4 +6,4 @@ TODO
 
 | Description | Link |
 | --- | --- |
-| Adafruit (Australian Plug Power Adapter) | https://www.adafruit.com/products/991 |
+| Adafruit | https://www.adafruit.com/products/991 |
