@@ -1,6 +1,6 @@
 ## Overview
 
-TODO
+Used to allow stacking multiple Pi HATs.
 
 ## Links
 
