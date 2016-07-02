@@ -6,4 +6,4 @@ TODO
 
 | Description | Link |
 | --- | --- |
-| Adafruit (8GB SD Card with Raspbian Jessie Operating System) | https://www.adafruit.com/products/2767 |
+| Adafruit | https://www.adafruit.com/products/2767 |
