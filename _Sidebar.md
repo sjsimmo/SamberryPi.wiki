@@ -4,7 +4,6 @@
 
 * [[Raspberry Pi 2 Model B]]
 * [[8GB SD Card with Raspbian Jessie]]
-* [[Power Supply - 5V 4A]]
 * [[Australian Plug Power Adapter]]
 * [[USB Battery Pack - 10000mAh]]
 
@@ -32,3 +31,4 @@
 * [[Half-sized Breadbard PCB]]
 * [[Pro Trinket]]
 * [[Trinket - Mini Microcontroller]]
+* [[Power Supply - 5V 4A]]
