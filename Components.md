@@ -1,6 +1,6 @@
 ## Raspberry Pi
 
-[Raspberry Pi 2 Model B](Raspberry+Pi+2+Model+B)
+[Raspberry Pi 2 Model B](Raspberry Pi 2 Model B)
 
 ## Sensors
 
