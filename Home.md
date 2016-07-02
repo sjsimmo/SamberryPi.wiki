@@ -1,3 +1,3 @@
 Welcome to the SamberryPi wiki!
 
-[Components](Components)
+Check out the links on the right -->
