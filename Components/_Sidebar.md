@@ -1,6 +1,7 @@
 # Home
 
 * [[Home]]
+* [[Components]]
 
 ## Raspberry Pi
 
