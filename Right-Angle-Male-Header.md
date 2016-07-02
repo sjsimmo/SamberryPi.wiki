@@ -1,6 +1,6 @@
 ## Overview
 
-TODO
+Used to allow stacking on top of servo Pi HAT.
 
 ## Links
 
