@@ -1,3 +1,5 @@
+# Components
+
 ## Raspberry Pi
 
 * [[Raspberry Pi 2 Model B]]
