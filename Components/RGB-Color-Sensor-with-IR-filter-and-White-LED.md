@@ -63,7 +63,7 @@ time.sleep(0.1)
 # TODO is there a better way to do this block read???
 i2c.write_byte(I2C_ADDRESS_RGB, 0x80|I2C_REG_CDATAL)
 while True:
-    data = bus.read_i2c_block_data(I2C_ADDRESS_RGB, 0)
+    data = i2c.read_i2c_block_data(I2C_ADDRESS_RGB, 0)
     clear = data[1] << 8 | data[0]
     red = data[3] << 8 | data[2]
     green = data[5] << 8 | data[4]
