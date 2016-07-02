@@ -1,4 +1,4 @@
 # Home
 
-* [[Home]]
-* [[Components]]
+* [Home](Home)
+* [Components](Components)
