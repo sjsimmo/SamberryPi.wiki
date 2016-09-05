@@ -10,6 +10,10 @@
 * [[Australian Plug Power Adapter]]
 * [[USB Battery Pack - 10000mAh]]
 
+## Microcontrollers
+* [[Trinket - Mini Microcontroller]]
+* [[Pro Trinket]]
+
 ## Interfaces
 
 * [[Capacitive Touchscreen]]
@@ -32,6 +36,4 @@
 * [[GPIO Stacking Header]]
 * [[Brass M2.5 Standoffs for Pi HATs]]
 * [[Half-sized Breadbard PCB]]
-* [[Pro Trinket]]
-* [[Trinket - Mini Microcontroller]]
 * [[Power Supply - 5V 4A]]
