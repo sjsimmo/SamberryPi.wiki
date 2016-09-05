@@ -4,6 +4,11 @@
 * [[8GB SD Card with Raspbian Jessie]]
 * [[Australian Plug Power Adapter]]
 * [[USB Battery Pack - 10000mAh]]
+* [[Pro Trinket]]
+
+## Microcontrollers
+* [[Trinket - Mini Microcontroller]]
+
 
 ## Interfaces
 
@@ -27,6 +32,4 @@
 * [[GPIO Stacking Header]]
 * [[Brass M2.5 Standoffs for Pi HATs]]
 * [[Half-sized Breadbard PCB]]
-* [[Pro Trinket]]
-* [[Trinket - Mini Microcontroller]]
 * [[Power Supply - 5V 4A]]
