@@ -8,7 +8,7 @@
 
 ## Microcontrollers
 * [[Trinket - Mini Microcontroller]]
-
+* [[Pro Trinket]]
 
 ## Interfaces
 
